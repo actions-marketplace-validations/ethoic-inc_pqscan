@@ -10,3 +10,6 @@ Public open-source repo from Ethoic Inc. Everything here is public: no credentia
 - Releases, crates.io publishing and Marketplace listing need the maintainer's explicit OK each time.
 - Commit as the GitHub noreply address.
 - Update `docs/HANDOFF.md` in the same PR when state, decisions or next steps change.
+
+## Release (autonomous release rule)
+Merging to main deploys: no. No deploying workflow on `main`, Pages project or other hookup (checked 2026-12-13); releases publish only on a `v*.*.*` tag and Action users pin tags.
